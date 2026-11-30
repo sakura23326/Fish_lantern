@@ -30,6 +30,9 @@
 			"Enabled": true,
 			"PlatformDenyList": [
 				"Mac"
+			],
+			"SupportedTargetPlatforms": [
+				"Win64"
 			]
 		}
 	]
